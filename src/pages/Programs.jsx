@@ -2,6 +2,14 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import PageHero from '../components/PageHero';
 
+import cncWorkshopImg from '../assets/banners/cnc_workshop.jpg';
+import iimCalcuttaImg from '../assets/banners/iim_calcutta.jpg';
+import konarkTempleImg from '../assets/banners/konark_temple.jpg';
+import sdiBhubaneswarImg from '../assets/banners/sdi_bhubaneswar.jpg';
+import niserVisitImg from '../assets/wings/wing_opttri.jpg';
+import nuclearScienceImg from '../assets/wings/wing_science.jpg';
+import maritimeAviationImg from '../assets/wings/wing_publications.jpg';
+
 export default function Programs() {
   return (
     <div className="programs-page animate-fade-in">
@@ -50,7 +58,7 @@ export default function Programs() {
 
             <div className="banner-media-box">
               <img
-                src="https://www.subhadracharitabletrust.org/img/slider/banner-1.jpeg"
+                src={cncWorkshopImg}
                 alt="LRP Odisha program"
               />
             </div>
@@ -78,7 +86,7 @@ export default function Programs() {
             <div style={{ background: '#ffffff', borderRadius: 'var(--border-radius-md)', overflow: 'hidden', boxShadow: 'var(--shadow-md)' }}>
               <div className="program-card-img-box">
                 <img
-                  src="https://www.subhadracharitabletrust.org/img/slider/niser-bhubaneswar-exposure-banner.png"
+                  src={niserVisitImg}
                   alt="NISER Visit"
                 />
               </div>
@@ -99,7 +107,7 @@ export default function Programs() {
             <div style={{ background: '#ffffff', borderRadius: 'var(--border-radius-md)', overflow: 'hidden', boxShadow: 'var(--shadow-md)' }}>
               <div className="program-card-img-box">
                 <img
-                  src="https://www.subhadracharitabletrust.org/img/slider/nuclear-science-kolkata-banner.png"
+                  src={nuclearScienceImg}
                   alt="Nuclear Science Kolkata"
                 />
               </div>
@@ -120,7 +128,7 @@ export default function Programs() {
             <div style={{ background: '#ffffff', borderRadius: 'var(--border-radius-md)', overflow: 'hidden', boxShadow: 'var(--shadow-md)' }}>
               <div className="program-card-img-box">
                 <img
-                  src="https://www.subhadracharitabletrust.org/img/slider/iim-calcutta-exposure-banner.png"
+                  src={iimCalcuttaImg}
                   alt="IIM Calcutta"
                 />
               </div>
@@ -141,7 +149,7 @@ export default function Programs() {
             <div style={{ background: '#ffffff', borderRadius: 'var(--border-radius-md)', overflow: 'hidden', boxShadow: 'var(--shadow-md)' }}>
               <div className="program-card-img-box">
                 <img
-                  src="https://www.subhadracharitabletrust.org/img/slider/konark-sun-temple-banner.png"
+                  src={konarkTempleImg}
                   alt="Konark Sun Temple"
                 />
               </div>
@@ -162,7 +170,7 @@ export default function Programs() {
             <div style={{ background: '#ffffff', borderRadius: 'var(--border-radius-md)', overflow: 'hidden', boxShadow: 'var(--shadow-md)' }}>
               <div className="program-card-img-box">
                 <img
-                  src="https://www.subhadracharitabletrust.org/img/slider/sdi-bhubaneswar-exposure-banner.png"
+                  src={sdiBhubaneswarImg}
                   alt="Skill Development Institute"
                 />
               </div>
@@ -183,7 +191,7 @@ export default function Programs() {
             <div style={{ background: '#ffffff', borderRadius: 'var(--border-radius-md)', overflow: 'hidden', boxShadow: 'var(--shadow-md)' }}>
               <div className="program-card-img-box">
                 <img
-                  src="https://www.subhadracharitabletrust.org/img/slider/maritime-aviation-heritage-banner.png"
+                  src={maritimeAviationImg}
                   alt="Maritime and Aviation"
                 />
               </div>

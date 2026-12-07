@@ -1,6 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 
+import sdiBhubaneswarImg from '../assets/banners/sdi_bhubaneswar.jpg';
+import wingCohen from '../assets/wings/wing_cohen.jpg';
+import wingVidwan from '../assets/wings/wing_vidwan.jpg';
+import wingScience from '../assets/wings/wing_science.jpg';
+import wingOpttri from '../assets/wings/wing_opttri.jpg';
+
 const HERO_BANNERS = [
   'https://www.subhadracharitabletrust.org/img/slider/banner-1.jpeg',
   'https://www.subhadracharitabletrust.org/img/slider/banner-2.jpeg',
@@ -381,7 +387,7 @@ export default function Home() {
 
               <div>
                 <img
-                  src="https://www.subhadracharitabletrust.org/img/slider/sdi-bhubaneswar-exposure-banner.png"
+                  src={sdiBhubaneswarImg}
                   alt="Skill Development Institute Bhubaneswar Exposure"
                   className="flagship-img"
                 />
@@ -455,7 +461,7 @@ export default function Home() {
                   </Link>
                 </div>
                 <div className="wing-media">
-                  <img src="https://www.subhadracharitabletrust.org/img/slider/banner-2.jpeg" alt="Cohen School" />
+                  <img src={wingCohen} alt="Cohen School" />
                 </div>
               </>
             )}
@@ -479,7 +485,7 @@ export default function Home() {
                   </Link>
                 </div>
                 <div className="wing-media">
-                  <img src="https://www.subhadracharitabletrust.org/img/slider/iit-bhubaneswar-semiconductor-banner.png" alt="Vidwan Classes" />
+                  <img src={wingVidwan} alt="Vidwan Classes" />
                 </div>
               </>
             )}
@@ -503,7 +509,7 @@ export default function Home() {
                   </Link>
                 </div>
                 <div className="wing-media">
-                  <img src="https://www.subhadracharitabletrust.org/img/slider/nuclear-science-kolkata-banner.png" alt="Science Movement" />
+                  <img src={wingScience} alt="Science Movement" />
                 </div>
               </>
             )}
@@ -527,7 +533,7 @@ export default function Home() {
                   </Link>
                 </div>
                 <div className="wing-media">
-                  <img src="https://www.subhadracharitabletrust.org/img/slider/niser-bhubaneswar-exposure-banner.png" alt="Teacher training" />
+                  <img src={wingOpttri} alt="Teacher training" />
                 </div>
               </>
             )}

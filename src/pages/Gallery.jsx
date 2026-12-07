@@ -1,6 +1,11 @@
 import React, { useState } from 'react';
 import PageHero from '../components/PageHero';
 
+import wingVidwan from '../assets/wings/wing_vidwan.jpg';
+import wingScience from '../assets/wings/wing_science.jpg';
+import konarkTempleImg from '../assets/banners/konark_temple.jpg';
+import sdiBhubaneswarImg from '../assets/banners/sdi_bhubaneswar.jpg';
+
 const GALLERY_IMAGES = [
   {
     id: 1,
@@ -63,28 +68,28 @@ const GALLERY_IMAGES = [
     title: 'Semiconductor Fabrication Lab Exposure at IIT Bhubaneswar',
     category: 'exposure',
     categoryLabel: 'Exposure Visits',
-    image: 'https://www.subhadracharitabletrust.org/img/slider/iit-bhubaneswar-semiconductor-banner.png'
+    image: wingVidwan
   },
   {
     id: 10,
     title: 'Hands-on Nuclear Science Demonstration at Saha Institute',
     category: 'science',
     categoryLabel: 'Science Movement',
-    image: 'https://www.subhadracharitabletrust.org/img/slider/nuclear-science-kolkata-banner.png'
+    image: wingScience
   },
   {
     id: 11,
     title: 'Heritage & Archaeo-Astronomy Study Tour at Konark Temple',
     category: 'exposure',
     categoryLabel: 'Exposure Visits',
-    image: 'https://www.subhadracharitabletrust.org/img/slider/konark-sun-temple-banner.png'
+    image: konarkTempleImg
   },
   {
     id: 12,
     title: 'Skill Development Institute (SDI) Industrial Robotics Workshop',
     category: 'exposure',
     categoryLabel: 'Skill Building',
-    image: 'https://www.subhadracharitabletrust.org/img/slider/sdi-bhubaneswar-exposure-banner.png'
+    image: sdiBhubaneswarImg
   }
 ];
 
