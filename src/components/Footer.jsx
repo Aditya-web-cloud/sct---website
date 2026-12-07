@@ -108,7 +108,14 @@ export default function Footer({ onShowToast }) {
             &copy; 2026 <strong>Subhadra Charitable Trust</strong>. All Rights Reserved. Reg. No. 2011 / Odisha.
           </div>
           <div>
-            Empowering Grassroots India with ❤️ | Multi-Page React Architecture
+            Made by{' '}
+            <a
+              href="https://briskodetechnology.com"
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              Briskode Technology Pvt. Ltd.
+            </a>
           </div>
         </div>
       </div>
