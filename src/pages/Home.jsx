@@ -81,7 +81,7 @@ const HOME_CAUSES = [
   }
 ];
 
-export default function Home({ onOpenDonate }) {
+export default function Home() {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [activeWingTab, setActiveWingTab] = useState('cohen');
 
@@ -232,16 +232,6 @@ export default function Home({ onOpenDonate }) {
                   <p className="cause-desc">{cause.desc}</p>
 
                   <div className="cause-footer">
-                    <button
-                      type="button"
-                      className="btn btn-gold"
-                      style={{ padding: '8px 18px', fontSize: '0.85rem' }}
-                      onClick={() => onOpenDonate && onOpenDonate(cause.amount)}
-                    >
-                      <i className="fa-solid fa-heart pulse-heart"></i>
-                      <span>Donate</span>
-                    </button>
-
                     <Link to="/causes" className="cause-btn-text">
                       <span>Read More</span>
                       <i className="fa-solid fa-chevron-right" style={{ fontSize: '0.75rem' }}></i>

@@ -48,7 +48,7 @@ export default function App() {
         {/* Dynamic Route Pages */}
         <main className="main-content">
           <Routes>
-            <Route path="/" element={<Home onOpenDonate={handleOpenDonate} />} />
+            <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
             <Route path="/wings" element={<Wings />} />
             <Route path="/causes" element={<Causes />} />
@@ -56,7 +56,7 @@ export default function App() {
             <Route path="/gallery" element={<Gallery />} />
             <Route path="/donate" element={<Donate onShowToast={showToast} />} />
             <Route path="/contact" element={<Contact onShowToast={showToast} />} />
-            <Route path="*" element={<Home onOpenDonate={handleOpenDonate} />} />
+            <Route path="*" element={<Home />} />
           </Routes>
         </main>
 
